@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		19DAF3572FADB5E9009C45CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 19DAF3382FADB5E6009C45CA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 19DAF33F2FADB5E6009C45CA;
+			remoteInfo = DigitalTrustTask;
+		};
+		19DAF3612FADB5E9009C45CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 19DAF3382FADB5E6009C45CA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 19DAF33F2FADB5E6009C45CA;
+			remoteInfo = DigitalTrustTask;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		19DAF3402FADB5E6009C45CA /* DigitalTrustTask.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DigitalTrustTask.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		19DAF3562FADB5E9009C45CA /* DigitalTrustTaskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigitalTrustTaskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		19DAF3602FADB5E9009C45CA /* DigitalTrustTaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigitalTrustTaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		19DAF3682FADB5E9009C45CA /* Exceptions for "DigitalTrustTask" folder in "DigitalTrustTask" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 19DAF33F2FADB5E6009C45CA /* DigitalTrustTask */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		19DAF3422FADB5E6009C45CA /* DigitalTrustTask */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				19DAF3682FADB5E9009C45CA /* Exceptions for "DigitalTrustTask" folder in "DigitalTrustTask" target */,
+			);
+			path = DigitalTrustTask;
+			sourceTree = "<group>";
+		};
+		19DAF3592FADB5E9009C45CA /* DigitalTrustTaskTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigitalTrustTaskTests;
+			sourceTree = "<group>";
+		};
+		19DAF3632FADB5E9009C45CA /* DigitalTrustTaskUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigitalTrustTaskUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		19DAF33D2FADB5E6009C45CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19DAF3532FADB5E9009C45CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19DAF35D2FADB5E9009C45CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		19DAF3372FADB5E6009C45CA = {
+			isa = PBXGroup;
+			children = (
+				19DAF3422FADB5E6009C45CA /* DigitalTrustTask */,
+				19DAF3592FADB5E9009C45CA /* DigitalTrustTaskTests */,
+				19DAF3632FADB5E9009C45CA /* DigitalTrustTaskUITests */,
+				19DAF3412FADB5E6009C45CA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		19DAF3412FADB5E6009C45CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				19DAF3402FADB5E6009C45CA /* DigitalTrustTask.app */,
+				19DAF3562FADB5E9009C45CA /* DigitalTrustTaskTests.xctest */,
+				19DAF3602FADB5E9009C45CA /* DigitalTrustTaskUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		19DAF33F2FADB5E6009C45CA /* DigitalTrustTask */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19DAF3692FADB5E9009C45CA /* Build configuration list for PBXNativeTarget "DigitalTrustTask" */;
+			buildPhases = (
+				19DAF33C2FADB5E6009C45CA /* Sources */,
+				19DAF33D2FADB5E6009C45CA /* Frameworks */,
+				19DAF33E2FADB5E6009C45CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				19DAF3422FADB5E6009C45CA /* DigitalTrustTask */,
+			);
+			name = DigitalTrustTask;
+			packageProductDependencies = (
+			);
+			productName = DigitalTrustTask;
+			productReference = 19DAF3402FADB5E6009C45CA /* DigitalTrustTask.app */;
+			productType = "com.apple.product-type.application";
+		};
+		19DAF3552FADB5E9009C45CA /* DigitalTrustTaskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19DAF36E2FADB5E9009C45CA /* Build configuration list for PBXNativeTarget "DigitalTrustTaskTests" */;
+			buildPhases = (
+				19DAF3522FADB5E9009C45CA /* Sources */,
+				19DAF3532FADB5E9009C45CA /* Frameworks */,
+				19DAF3542FADB5E9009C45CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				19DAF3582FADB5E9009C45CA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				19DAF3592FADB5E9009C45CA /* DigitalTrustTaskTests */,
+			);
+			name = DigitalTrustTaskTests;
+			packageProductDependencies = (
+			);
+			productName = DigitalTrustTaskTests;
+			productReference = 19DAF3562FADB5E9009C45CA /* DigitalTrustTaskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		19DAF35F2FADB5E9009C45CA /* DigitalTrustTaskUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19DAF3712FADB5E9009C45CA /* Build configuration list for PBXNativeTarget "DigitalTrustTaskUITests" */;
+			buildPhases = (
+				19DAF35C2FADB5E9009C45CA /* Sources */,
+				19DAF35D2FADB5E9009C45CA /* Frameworks */,
+				19DAF35E2FADB5E9009C45CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				19DAF3622FADB5E9009C45CA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				19DAF3632FADB5E9009C45CA /* DigitalTrustTaskUITests */,
+			);
+			name = DigitalTrustTaskUITests;
+			packageProductDependencies = (
+			);
+			productName = DigitalTrustTaskUITests;
+			productReference = 19DAF3602FADB5E9009C45CA /* DigitalTrustTaskUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		19DAF3382FADB5E6009C45CA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					19DAF33F2FADB5E6009C45CA = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					19DAF3552FADB5E9009C45CA = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 19DAF33F2FADB5E6009C45CA;
+					};
+					19DAF35F2FADB5E9009C45CA = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 19DAF33F2FADB5E6009C45CA;
+					};
+				};
+			};
+			buildConfigurationList = 19DAF33B2FADB5E6009C45CA /* Build configuration list for PBXProject "DigitalTrustTask" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 19DAF3372FADB5E6009C45CA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 19DAF3412FADB5E6009C45CA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				19DAF33F2FADB5E6009C45CA /* DigitalTrustTask */,
+				19DAF3552FADB5E9009C45CA /* DigitalTrustTaskTests */,
+				19DAF35F2FADB5E9009C45CA /* DigitalTrustTaskUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		19DAF33E2FADB5E6009C45CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19DAF3542FADB5E9009C45CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19DAF35E2FADB5E9009C45CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19DAF33C2FADB5E6009C45CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19DAF3522FADB5E9009C45CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19DAF35C2FADB5E9009C45CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		19DAF3582FADB5E9009C45CA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 19DAF33F2FADB5E6009C45CA /* DigitalTrustTask */;
+			targetProxy = 19DAF3572FADB5E9009C45CA /* PBXContainerItemProxy */;
+		};
+		19DAF3622FADB5E9009C45CA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 19DAF33F2FADB5E6009C45CA /* DigitalTrustTask */;
+			targetProxy = 19DAF3612FADB5E9009C45CA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		19DAF36A2FADB5E9009C45CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42X49F8AAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DigitalTrustTask/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usm.DigitalTrustTask;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		19DAF36B2FADB5E9009C45CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42X49F8AAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DigitalTrustTask/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usm.DigitalTrustTask;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		19DAF36C2FADB5E9009C45CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		19DAF36D2FADB5E9009C45CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		19DAF36F2FADB5E9009C45CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42X49F8AAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usm.DigitalTrustTaskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DigitalTrustTask.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DigitalTrustTask";
+			};
+			name = Debug;
+		};
+		19DAF3702FADB5E9009C45CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42X49F8AAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usm.DigitalTrustTaskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DigitalTrustTask.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DigitalTrustTask";
+			};
+			name = Release;
+		};
+		19DAF3722FADB5E9009C45CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42X49F8AAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usm.DigitalTrustTaskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DigitalTrustTask;
+			};
+			name = Debug;
+		};
+		19DAF3732FADB5E9009C45CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 42X49F8AAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usm.DigitalTrustTaskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DigitalTrustTask;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19DAF33B2FADB5E6009C45CA /* Build configuration list for PBXProject "DigitalTrustTask" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19DAF36C2FADB5E9009C45CA /* Debug */,
+				19DAF36D2FADB5E9009C45CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		19DAF3692FADB5E9009C45CA /* Build configuration list for PBXNativeTarget "DigitalTrustTask" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19DAF36A2FADB5E9009C45CA /* Debug */,
+				19DAF36B2FADB5E9009C45CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		19DAF36E2FADB5E9009C45CA /* Build configuration list for PBXNativeTarget "DigitalTrustTaskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19DAF36F2FADB5E9009C45CA /* Debug */,
+				19DAF3702FADB5E9009C45CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		19DAF3712FADB5E9009C45CA /* Build configuration list for PBXNativeTarget "DigitalTrustTaskUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19DAF3722FADB5E9009C45CA /* Debug */,
+				19DAF3732FADB5E9009C45CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 19DAF3382FADB5E6009C45CA /* Project object */;
+}
